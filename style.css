@@ -1,0 +1,45 @@
+.container {
+  width : 575px;
+  height: 825px;
+
+  background-color: rgba(166, 222, 166, 0.6);
+  padding-left: 50px;
+}
+
+#height,
+#weight{
+  width:150px;
+  height: 25px;
+  margin-top: 30px;
+}
+
+button{
+  width:180px;
+  height:35px;
+  margin-left: 90px;
+  margin-top: 30px;
+  background-color:rgb(250, 247, 247);
+  padding: 2px 30px;
+  border-radius: 8px;
+  color: rgb(0, 0, 0);
+  text-decoration-color: none;
+  border:2px solid #212121;
+  font-size:25px ;
+}
+
+#results{
+  font-size: 35px;
+  margin-left: 90px;
+  margin-top: 20px;
+  color: rgb(241, 241, 241);
+
+}
+#weight-guide{
+  margin-left: 90px;
+  margin-top: 40px;
+
+}
+h1{
+  padding-left: 15px;
+  padding-top:25px;
+}

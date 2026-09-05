@@ -43,3 +43,10 @@ h1{
   padding-left: 15px;
   padding-top:25px;
 }
+
+footer{
+  margin-left: 100px;
+  margin-top: 200px;
+  font-style: italic;
+
+}
